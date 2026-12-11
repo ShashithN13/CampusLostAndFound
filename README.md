@@ -1,56 +1,108 @@
-# Welcome to your Expo app 👋
+# Campus Lost and Found
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A mobile application developed using **React Native (Expo)** and **Firebase Cloud Firestore** to manage lost and found item notices within a campus.
 
-## Get started
+## Features
 
-1. Install dependencies
+- View all Lost and Found item notices.
+- Real-time data synchronization using Firebase Firestore.
+- Filter items by All, Lost, and Found categories.
+- Add new Lost or Found notices.
+- Edit existing item details.
+- Delete notices with a confirmation alert.
+- Update an item's status with a single tap.
+- View the total number of Lost and Found items.
+
+## Technologies Used
+
+- React Native
+- Expo
+- TypeScript
+- Firebase Cloud Firestore
+- Firebase Modular Web SDK
+- Expo Router
+- `@expo/vector-icons`
+
+## Project Structure
+
+```text
+CampusLostAndFound/
+├── app/
+│   ├── _layout.tsx
+│   └── index.tsx
+├── config/
+│   └── firebaseConfig.ts
+├── services/
+│   └── itemService.ts
+├── package.json
+├── package-lock.json
+└── app.json
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/ShashithN13/CampusLostAndFound.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd CampusLostAndFound
+   ```
+
+3. Install dependencies:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+4. Configure Firebase:
+
+   - Create a Firebase project.
+   - Create a Cloud Firestore database.
+   - Register a Web App in Firebase.
+   - Add your Firebase configuration details to `config/firebaseConfig.ts`.
+
+5. Start the Expo development server:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+6. Scan the QR code using the Expo Go application to run the app on a mobile device.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Database
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+This application uses **Cloud Firestore** to store lost and found item information.
 
-## Get a fresh project
+The main collection used is:
 
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+lost_items
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+The application uses Firestore CRUD operations:
 
-### Other setup steps
+- Create – Add new items.
+- Read – Retrieve items in real time using `onSnapshot()`.
+- Update – Edit item details and change item status.
+- Delete – Remove existing items.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## Screenshots
 
-## Learn more
+Application screenshots are available in the `Output_Screens` folder.
 
-To learn more about developing your project with Expo, look at the following resources:
+## Notes
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- `package.json` and `package-lock.json` are included in the repository.
+- `node_modules/` and local environment/configuration files should not be uploaded.
+- Replace the Firebase configuration placeholders with your own project configuration before running the application.
 
-## Join the community
+## Developed For
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Mobile Application Development – Practical Tutorial 09  
+Department of Statistics & Computer Science  
+University of Kelaniya
